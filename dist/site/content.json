@@ -1,0 +1,969 @@
+{
+ "owner": "sriharshithavaranasi",
+ "fetchedAt": "2026-12-30T14:57:57.327Z",
+ "about": {
+  "repo": "sriharshithavaranasi",
+  "lines": [
+   "# Sri Harshitha Varanasi",
+   "",
+   "I build safeguards for AI agents and study how tone changes a language model’s answers.",
+   "",
+   "I also teach Telugu, write about geopolitics, and build tiny cameras.",
+   "",
+   "[GitHub](https://github.com/sriharshithavaranasi)",
+   "[LinkedIn](https://www.linkedin.com/in/sri-harshitha-varanasi-274540229/)",
+   "[Email](mailto:sriharshitha.varanasi@gmail.com)",
+   "[Résumé](../Sri-Harshitha-Varanasi-Resume.pdf)"
+  ]
+ },
+ "identity": {
+  "name": "Sri Harshitha Varanasi",
+  "first": "Harshitha",
+  "last": "Varanasi",
+  "terminalUser": "harshitha",
+  "github": "sriharshithavaranasi",
+  "storagePrefix": "harshitha.nvim",
+  "tagline": "AI security, language models, hardware.",
+  "location": "Athens, GA",
+  "resume": "Sri-Harshitha-Varanasi-Resume.pdf",
+  "barTitle": "SRI HARSHITHA VARANASI",
+  "domain": "Neovim portfolio"
+ },
+ "profile": {
+  "bio": "I build safeguards for AI agents and study how tone changes a language model’s answers.",
+  "extra": "I also teach Telugu, write about geopolitics, and build tiny cameras.",
+  "education": "B.S. in Computer Science · Statistics minor",
+  "date": "Expected May 2028",
+  "certificates": "Applied Data Science, Cybersecurity and Privacy, AI – Computing",
+  "certifications": "Google AI, Cybersecurity, Data Analytics",
+  "school": "University of Georgia · Morehead Honors College",
+  "intro": "Incoming Amazon SDE intern · Summer 2027"
+ },
+ "beyond": [
+  {
+   "org": "SiliconAndhra Manabadi",
+   "title": "Advanced Telugu Teacher",
+   "when": "Aug 2021 – Present",
+   "desc": "I teach weekly classes for more than 20 students and have been teaching Telugu for over five years."
+  },
+  {
+   "org": "PGurus",
+   "title": "Author & Investigative Journalist",
+   "when": "May 2023 – Present",
+   "desc": "My investigations into geopolitics have reached more than 100,000 readers."
+  }
+ ],
+ "projects": [
+  {
+   "id": "agentrust",
+   "name": "AgenTrust",
+   "tag": "AI security",
+   "category": "AI & research",
+   "when": "2026 – Present",
+   "role": "Lead AI Security Engineer",
+   "desc": "A security layer that decides whether an AI agent can act, needs approval, or must stop.",
+   "question": "Should an AI agent follow an urgent request?",
+   "long": "An instruction can sound authoritative even when the person giving it has no authority. I took findings from our research on language models and built a way to check an agent’s actions across four tools.",
+   "outcome": "I score each proposed action on authority, alignment, manipulation, and reversibility. The system uses those signals to allow the action, escalate it for review, or block it.",
+   "stack": [
+    "Agent security",
+    "Red teaming",
+    "LLM evaluation"
+   ],
+   "shots": [
+    "shots/agentrust-view.svg",
+    "shots/agentrust-notes.svg"
+   ],
+   "more": false,
+   "githubRepo": "",
+   "url": null,
+   "stats": [
+    [
+     "SIGNALS",
+     "4"
+    ],
+    [
+     "TOOLS",
+     "4"
+    ],
+    [
+     "DECISIONS",
+     "3"
+    ]
+   ],
+   "repo": "agentrust",
+   "description": "A security layer that decides whether an AI agent can act, needs approval, or must stop.",
+   "stars": null,
+   "language": "Agent security",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": null,
+   "images": [
+    {
+     "file": "shots/agentrust-view.svg",
+     "source": "shots/agentrust-view.svg",
+     "alt": "AgenTrust · A security layer that decides whether an AI agent can act, needs approval, or must stop.",
+     "label": "overview.svg",
+     "xray": false
+    },
+    {
+     "file": "shots/agentrust-notes.svg",
+     "source": "shots/agentrust-notes.svg",
+     "alt": "AgenTrust · I score each proposed action on authority, alignment, manipulation, and reversibility. The system uses those signals to allow the action, escalate it for review, or block it.",
+     "label": "notes.svg",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# AgenTrust",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### A security layer that decides whether an AI agent can act, needs approval, or must stop.",
+    "",
+    "An instruction can sound authoritative even when the person giving it has no",
+    "authority. I took findings from our research on language models and built a",
+    "way to check an agent’s actions across four tools.",
+    "",
+    "Built with Agent security · Red teaming · LLM evaluation",
+    "",
+    "\u0001IMG1\u0001",
+    ""
+   ]
+  },
+  {
+   "id": "lumi",
+   "name": "Lumi",
+   "tag": "Assistive tech",
+   "category": "Hardware",
+   "when": "Hacklanta · Oct 2026",
+   "role": "Firmware & computer vision",
+   "desc": "A tactile Braille tutor that turns photos into lessons. I built it for under $40.",
+   "question": "What if you could learn Braille from a photo?",
+   "long": "I built Lumi to make hands-on Braille practice more affordable. My computer vision code turns a photograph into a lesson, and my firmware runs the physical interface.",
+   "outcome": "Seven buttons, six LEDs, and a stepper wheel bring the lesson to life. The prototype cost less than $40 to build.",
+   "stack": [
+    "Arduino",
+    "C++",
+    "Python",
+    "Computer vision"
+   ],
+   "shots": [
+    "shots/lumi-view.svg",
+    "shots/lumi-notes.svg"
+   ],
+   "more": false,
+   "githubRepo": "",
+   "url": null,
+   "stats": [
+    [
+     "COST",
+     "< $40"
+    ],
+    [
+     "BUTTONS",
+     "7"
+    ],
+    [
+     "LEDs",
+     "6"
+    ]
+   ],
+   "repo": "lumi",
+   "description": "A tactile Braille tutor that turns photos into lessons. I built it for under $40.",
+   "stars": null,
+   "language": "Arduino",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": null,
+   "images": [
+    {
+     "file": "shots/lumi-view.svg",
+     "source": "shots/lumi-view.svg",
+     "alt": "Lumi · A tactile Braille tutor that turns photos into lessons. I built it for under $40.",
+     "label": "overview.svg",
+     "xray": false
+    },
+    {
+     "file": "shots/lumi-notes.svg",
+     "source": "shots/lumi-notes.svg",
+     "alt": "Lumi · Seven buttons, six LEDs, and a stepper wheel bring the lesson to life. The prototype cost less than $40 to build.",
+     "label": "notes.svg",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# Lumi",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### A tactile Braille tutor that turns photos into lessons. I built it for under $40.",
+    "",
+    "I built Lumi to make hands-on Braille practice more affordable. My computer",
+    "vision code turns a photograph into a lesson, and my firmware runs the",
+    "physical interface.",
+    "",
+    "Built with Arduino · C++ · Python · Computer vision",
+    "",
+    "\u0001IMG1\u0001",
+    ""
+   ]
+  },
+  {
+   "id": "authority-bias",
+   "name": "Authority bias in LLMs",
+   "tag": "AI research",
+   "category": "AI & research",
+   "when": "UGA · CHI 2027 submission",
+   "role": "Undergraduate Lead Researcher",
+   "desc": "Changing a prompt’s tone made AI answers 61.3% longer in our study of 540 responses.",
+   "question": "Does sounding like an expert change the answer?",
+   "long": "I led 40 undergraduate, graduate, and PhD researchers in a study of 540 responses from GPT-5.1 and Gemini 3. We changed how prompts sounded and measured what happened to the answers.",
+   "outcome": "Tone alone increased answer length by 61.3%. When prompts sounded like they came from a layperson, responses omitted all six required formulas. An authoritative tone retained 88%. We submitted the study to CHI 2027.",
+   "stack": [
+    "LLM evaluation",
+    "GPT-5.1",
+    "Gemini 3"
+   ],
+   "shots": [
+    "shots/tone-view.svg",
+    "shots/tone-notes.svg"
+   ],
+   "more": false,
+   "githubRepo": "",
+   "url": null,
+   "stats": [
+    [
+     "RESPONSES",
+     "540"
+    ],
+    [
+     "TEAM",
+     "40"
+    ],
+    [
+     "MONTHS",
+     "9"
+    ]
+   ],
+   "repo": "authority-bias",
+   "description": "Changing a prompt’s tone made AI answers 61.3% longer in our study of 540 responses.",
+   "stars": null,
+   "language": "LLM evaluation",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": null,
+   "images": [
+    {
+     "file": "shots/tone-view.svg",
+     "source": "shots/tone-view.svg",
+     "alt": "Authority bias in LLMs · Changing a prompt’s tone made AI answers 61.3% longer in our study of 540 responses.",
+     "label": "overview.svg",
+     "xray": false
+    },
+    {
+     "file": "shots/tone-notes.svg",
+     "source": "shots/tone-notes.svg",
+     "alt": "Authority bias in LLMs · Tone alone increased answer length by 61.3%. When prompts sounded like they came from a layperson, responses omitted all six required formulas. An authoritative tone retained 88%. We submitted the study to CHI 2027.",
+     "label": "notes.svg",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# Authority bias in LLMs",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### Changing a prompt’s tone made AI answers 61.3% longer in our study of 540 responses.",
+    "",
+    "I led 40 undergraduate, graduate, and PhD researchers in a study of 540",
+    "responses from GPT-5.1 and Gemini 3. We changed how prompts sounded and",
+    "measured what happened to the answers.",
+    "",
+    "Built with LLM evaluation · GPT-5.1 · Gemini 3",
+    "",
+    "\u0001IMG1\u0001",
+    ""
+   ]
+  },
+  {
+   "id": "bomma",
+   "name": "Bomma",
+   "tag": "Personal build",
+   "category": "Hardware",
+   "when": "Personal project",
+   "role": "Hardware & web interface",
+   "desc": "A backpack camera with a physical shutter and a live gallery on my phone.",
+   "question": "Could I leave my phone in my pocket?",
+   "long": "I wanted the simplicity of a disposable camera on my backpack. For my first hardware project, I wired a physical shutter button, status LEDs, a camera module, and a microSD card to an ESP32.",
+   "outcome": "I moved the circuit onto a tiny breadboard, made a case, and got the camera running on battery power. I can take photos with one button and open the live view or gallery on my phone.",
+   "stack": [
+    "ESP32",
+    "OV2640",
+    "microSD",
+    "Embedded web"
+   ],
+   "shots": [
+    "shots/bomma-view.svg",
+    "shots/bomma-notes.svg"
+   ],
+   "more": false,
+   "githubRepo": "",
+   "url": null,
+   "stats": [
+    [
+     "BOARD",
+     "ESP32"
+    ],
+    [
+     "SENSOR",
+     "OV2640"
+    ],
+    [
+     "STORAGE",
+     "microSD"
+    ]
+   ],
+   "repo": "bomma",
+   "description": "A backpack camera with a physical shutter and a live gallery on my phone.",
+   "stars": null,
+   "language": "ESP32",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": null,
+   "images": [
+    {
+     "file": "shots/bomma-view.svg",
+     "source": "shots/bomma-view.svg",
+     "alt": "Bomma · A backpack camera with a physical shutter and a live gallery on my phone.",
+     "label": "overview.svg",
+     "xray": false
+    },
+    {
+     "file": "shots/bomma-notes.svg",
+     "source": "shots/bomma-notes.svg",
+     "alt": "Bomma · I moved the circuit onto a tiny breadboard, made a case, and got the camera running on battery power. I can take photos with one button and open the live view or gallery on my phone.",
+     "label": "notes.svg",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# Bomma",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### A backpack camera with a physical shutter and a live gallery on my phone.",
+    "",
+    "I wanted the simplicity of a disposable camera on my backpack. For my first",
+    "hardware project, I wired a physical shutter button, status LEDs, a camera",
+    "module, and a microSD card to an ESP32.",
+    "",
+    "Built with ESP32 · OV2640 · microSD · Embedded web",
+    "",
+    "\u0001IMG1\u0001",
+    ""
+   ]
+  },
+  {
+   "id": "synthesis-auditor",
+   "name": "Synthesis Quality Auditor",
+   "tag": "AI evaluation",
+   "category": "AI & research",
+   "when": "2026",
+   "role": "Development & evaluation",
+   "desc": "A tool that checks AI summaries against their sources. It flagged 29 cases of undue agreement.",
+   "question": "Can you trace every claim back to its source?",
+   "long": "An AI summary can sound convincing even as it starts agreeing with a reader at the expense of the evidence. I built and deployed an auditor that uses Llama through Groq to check each generated claim against the source material.",
+   "outcome": "The auditor verified 94.1% of claims and flagged 29 cases where summaries drifted toward agreement with the user.",
+   "stack": [
+    "Llama",
+    "Groq API",
+    "Vercel",
+    "LLM evaluation"
+   ],
+   "shots": [
+    "shots/auditor-view.svg",
+    "shots/auditor-notes.svg"
+   ],
+   "more": false,
+   "githubRepo": "",
+   "url": null,
+   "stats": [
+    [
+     "VERIFIED",
+     "94.1%"
+    ],
+    [
+     "FLAGGED",
+     "29"
+    ],
+    [
+     "MODEL",
+     "Llama"
+    ]
+   ],
+   "repo": "synthesis-auditor",
+   "description": "A tool that checks AI summaries against their sources. It flagged 29 cases of undue agreement.",
+   "stars": null,
+   "language": "Llama",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": null,
+   "images": [
+    {
+     "file": "shots/auditor-view.svg",
+     "source": "shots/auditor-view.svg",
+     "alt": "Synthesis Quality Auditor · A tool that checks AI summaries against their sources. It flagged 29 cases of undue agreement.",
+     "label": "overview.svg",
+     "xray": false
+    },
+    {
+     "file": "shots/auditor-notes.svg",
+     "source": "shots/auditor-notes.svg",
+     "alt": "Synthesis Quality Auditor · The auditor verified 94.1% of claims and flagged 29 cases where summaries drifted toward agreement with the user.",
+     "label": "notes.svg",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# Synthesis Quality Auditor",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### A tool that checks AI summaries against their sources. It flagged 29 cases of undue agreement.",
+    "",
+    "An AI summary can sound convincing even as it starts agreeing with a reader",
+    "at the expense of the evidence. I built and deployed an auditor that uses",
+    "Llama through Groq to check each generated claim against the source",
+    "material.",
+    "",
+    "Built with Llama · Groq API · Vercel · LLM evaluation",
+    "",
+    "\u0001IMG1\u0001",
+    ""
+   ]
+  },
+  {
+   "id": "voltra",
+   "name": "VOLTra",
+   "tag": "Data visualization",
+   "category": "Data",
+   "when": "Hackalytics · Georgia Tech · 2025",
+   "role": "Full-stack development",
+   "desc": "A map of EV battery recycling gaps across all 50 states, built from federal data.",
+   "question": "Which states have gaps in battery recycling?",
+   "long": "Federal datasets cover the whole country, but recycling decisions often happen at the state level. I built a Python platform that brings government data together so people can compare recycling gaps across all 50 states.",
+   "outcome": "The project estimated that $8.2 billion to $28.3 billion worth of critical minerals go to waste each year.",
+   "stack": [
+    "Python",
+    "Government APIs",
+    "Data visualization"
+   ],
+   "shots": [
+    "shots/voltra-view.svg",
+    "shots/voltra-notes.svg"
+   ],
+   "more": false,
+   "githubRepo": "",
+   "url": null,
+   "stats": [
+    [
+     "STATES",
+     "50"
+    ],
+    [
+     "LOW",
+     "$8.2B"
+    ],
+    [
+     "HIGH",
+     "$28.3B"
+    ]
+   ],
+   "repo": "voltra",
+   "description": "A map of EV battery recycling gaps across all 50 states, built from federal data.",
+   "stars": null,
+   "language": "Python",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": null,
+   "images": [
+    {
+     "file": "shots/voltra-view.svg",
+     "source": "shots/voltra-view.svg",
+     "alt": "VOLTra · A map of EV battery recycling gaps across all 50 states, built from federal data.",
+     "label": "overview.svg",
+     "xray": false
+    },
+    {
+     "file": "shots/voltra-notes.svg",
+     "source": "shots/voltra-notes.svg",
+     "alt": "VOLTra · The project estimated that $8.2 billion to $28.3 billion worth of critical minerals go to waste each year.",
+     "label": "notes.svg",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# VOLTra",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### A map of EV battery recycling gaps across all 50 states, built from federal data.",
+    "",
+    "Federal datasets cover the whole country, but recycling decisions often",
+    "happen at the state level. I built a Python platform that brings government",
+    "data together so people can compare recycling gaps across all 50 states.",
+    "",
+    "Built with Python · Government APIs · Data visualization",
+    "",
+    "\u0001IMG1\u0001",
+    ""
+   ]
+  }
+ ],
+ "palettes": [
+  {
+   "name": "Blackmoney",
+   "description": "Warm paper on near-black",
+   "light": false,
+   "bg": "#0b0b0a",
+   "fg": "#ebe6db",
+   "accent": "#e7c58a",
+   "kinds": {
+    "keyword": "#7fd1a0",
+    "string": "#e6c37a",
+    "number": "#f0885b",
+    "function": "#8fd0ee",
+    "type": "#c9a0e8",
+    "comment": "#7a766a",
+    "text": "#ebe6db",
+    "ident": "#cbe0c9",
+    "member": "#8fd0ee",
+    "punct": "#86837d"
+   },
+   "cursorline": "#11110f",
+   "ansi": [
+    "#0b0b0a",
+    "#7fd1a0",
+    "#e6c37a",
+    "#f0885b",
+    "#8fd0ee",
+    "#c9a0e8",
+    "#e7c58a",
+    "#ebe6db",
+    "#7a766a",
+    "#7fd1a0",
+    "#e6c37a",
+    "#f0885b",
+    "#8fd0ee",
+    "#c9a0e8",
+    "#e7c58a",
+    "#ebe6db"
+   ],
+   "color1": "#7fd1a0"
+  },
+  {
+   "name": "Paper",
+   "description": "Light, ink on cream",
+   "light": true,
+   "bg": "#f6f2e9",
+   "fg": "#1d1c1a",
+   "accent": "#b4532a",
+   "kinds": {
+    "keyword": "#2f6f4f",
+    "string": "#8a5a1a",
+    "number": "#b4532a",
+    "function": "#2c5d8a",
+    "type": "#5a4a8a",
+    "comment": "#8c887c",
+    "text": "#1d1c1a",
+    "ident": "#22352a",
+    "member": "#2c5d8a",
+    "punct": "#7f7c77"
+   },
+   "cursorline": "#ece8e0",
+   "ansi": [
+    "#f6f2e9",
+    "#2f6f4f",
+    "#8a5a1a",
+    "#b4532a",
+    "#2c5d8a",
+    "#5a4a8a",
+    "#b4532a",
+    "#1d1c1a",
+    "#8c887c",
+    "#2f6f4f",
+    "#8a5a1a",
+    "#b4532a",
+    "#2c5d8a",
+    "#5a4a8a",
+    "#b4532a",
+    "#1d1c1a"
+   ],
+   "color1": "#2f6f4f"
+  },
+  {
+   "name": "Sora",
+   "description": "Cool steel and teal",
+   "light": false,
+   "bg": "#0b1015",
+   "fg": "#d9e4ee",
+   "accent": "#4cc9f0",
+   "kinds": {
+    "keyword": "#4cc9f0",
+    "string": "#a9d6e5",
+    "number": "#ffa94d",
+    "function": "#9fb4ff",
+    "type": "#6ee7b7",
+    "comment": "#56687a",
+    "text": "#d9e4ee",
+    "ident": "#afdcef",
+    "member": "#9fb4ff",
+    "punct": "#7c858c"
+   },
+   "cursorline": "#111820",
+   "ansi": [
+    "#0b1015",
+    "#4cc9f0",
+    "#a9d6e5",
+    "#ffa94d",
+    "#9fb4ff",
+    "#6ee7b7",
+    "#4cc9f0",
+    "#d9e4ee",
+    "#56687a",
+    "#4cc9f0",
+    "#a9d6e5",
+    "#ffa94d",
+    "#9fb4ff",
+    "#6ee7b7",
+    "#4cc9f0",
+    "#d9e4ee"
+   ],
+   "color1": "#4cc9f0"
+  },
+  {
+   "name": "Circuit",
+   "description": "Board green, phosphor on black",
+   "light": false,
+   "bg": "#07110c",
+   "fg": "#d3f0dd",
+   "accent": "#3ddc84",
+   "kinds": {
+    "keyword": "#3ddc84",
+    "string": "#ffd166",
+    "number": "#ff8f70",
+    "function": "#59c3f0",
+    "type": "#c792ea",
+    "comment": "#4d6b5a",
+    "text": "#d3f0dd",
+    "ident": "#a6eac2",
+    "member": "#59c3f0",
+    "punct": "#778c7f"
+   },
+   "cursorline": "#0b1a12",
+   "ansi": [
+    "#07110c",
+    "#3ddc84",
+    "#ffd166",
+    "#ff8f70",
+    "#59c3f0",
+    "#c792ea",
+    "#3ddc84",
+    "#d3f0dd",
+    "#4d6b5a",
+    "#3ddc84",
+    "#ffd166",
+    "#ff8f70",
+    "#59c3f0",
+    "#c792ea",
+    "#3ddc84",
+    "#d3f0dd"
+   ],
+   "color1": "#3ddc84"
+  },
+  {
+   "name": "Amber",
+   "description": "Warm amber on ink",
+   "light": false,
+   "bg": "#0e0c08",
+   "fg": "#f1e6cc",
+   "accent": "#f7931a",
+   "kinds": {
+    "keyword": "#f7931a",
+    "string": "#e8d9a0",
+    "number": "#ff7a59",
+    "function": "#ffcf6b",
+    "type": "#9ad1d4",
+    "comment": "#7a6a4a",
+    "text": "#f1e6cc",
+    "ident": "#f3cd97",
+    "member": "#ffcf6b",
+    "punct": "#8b8474"
+   },
+   "cursorline": "#15120c",
+   "ansi": [
+    "#0e0c08",
+    "#f7931a",
+    "#e8d9a0",
+    "#ff7a59",
+    "#ffcf6b",
+    "#9ad1d4",
+    "#f7931a",
+    "#f1e6cc",
+    "#7a6a4a",
+    "#f7931a",
+    "#e8d9a0",
+    "#ff7a59",
+    "#ffcf6b",
+    "#9ad1d4",
+    "#f7931a",
+    "#f1e6cc"
+   ],
+   "color1": "#f7931a"
+  },
+  {
+   "name": "Indigo",
+   "description": "Violet on deep indigo",
+   "light": false,
+   "bg": "#0d0b14",
+   "fg": "#e2dcf2",
+   "accent": "#a97bff",
+   "kinds": {
+    "keyword": "#a97bff",
+    "string": "#c7b8f0",
+    "number": "#ff9ecb",
+    "function": "#8fb2ff",
+    "type": "#7ad9d0",
+    "comment": "#665f80",
+    "text": "#e2dcf2",
+    "ident": "#d1bff6",
+    "member": "#8fb2ff",
+    "punct": "#827e8e"
+   },
+   "cursorline": "#14111e",
+   "ansi": [
+    "#0d0b14",
+    "#a97bff",
+    "#c7b8f0",
+    "#ff9ecb",
+    "#8fb2ff",
+    "#7ad9d0",
+    "#a97bff",
+    "#e2dcf2",
+    "#665f80",
+    "#a97bff",
+    "#c7b8f0",
+    "#ff9ecb",
+    "#8fb2ff",
+    "#7ad9d0",
+    "#a97bff",
+    "#e2dcf2"
+   ],
+   "color1": "#a97bff"
+  },
+  {
+   "name": "Crimson",
+   "description": "Warm terracotta and charcoal",
+   "light": false,
+   "bg": "#140a0a",
+   "fg": "#f4e3d0",
+   "accent": "#ff8f1f",
+   "kinds": {
+    "keyword": "#ff8f1f",
+    "string": "#e8c39e",
+    "number": "#ffd27a",
+    "function": "#7fd1c8",
+    "type": "#e08a96",
+    "comment": "#7a5a52",
+    "text": "#f4e3d0",
+    "ident": "#f7ca9b",
+    "member": "#7fd1c8",
+    "punct": "#8f8177"
+   },
+   "cursorline": "#1e0f0f",
+   "ansi": [
+    "#140a0a",
+    "#ff8f1f",
+    "#e8c39e",
+    "#ffd27a",
+    "#7fd1c8",
+    "#e08a96",
+    "#ff8f1f",
+    "#f4e3d0",
+    "#7a5a52",
+    "#ff8f1f",
+    "#e8c39e",
+    "#ffd27a",
+    "#7fd1c8",
+    "#e08a96",
+    "#ff8f1f",
+    "#f4e3d0"
+   ],
+   "color1": "#ff8f1f"
+  },
+  {
+   "name": "Slate",
+   "description": "Neutral graphite",
+   "light": false,
+   "bg": "#111214",
+   "fg": "#d6d8dc",
+   "accent": "#9aa5b1",
+   "kinds": {
+    "keyword": "#9ab0c4",
+    "string": "#b9c4b0",
+    "number": "#d3a37a",
+    "function": "#c4b8d6",
+    "type": "#a3c4c0",
+    "comment": "#666b73",
+    "text": "#d6d8dc",
+    "ident": "#c4ccd5",
+    "member": "#c4b8d6",
+    "punct": "#7d7f82"
+   },
+   "cursorline": "#1a1b1e",
+   "ansi": [
+    "#111214",
+    "#9ab0c4",
+    "#b9c4b0",
+    "#d3a37a",
+    "#c4b8d6",
+    "#a3c4c0",
+    "#9aa5b1",
+    "#d6d8dc",
+    "#666b73",
+    "#9ab0c4",
+    "#b9c4b0",
+    "#d3a37a",
+    "#c4b8d6",
+    "#a3c4c0",
+    "#9aa5b1",
+    "#d6d8dc"
+   ],
+   "color1": "#9ab0c4"
+  }
+ ],
+ "themeStats": {},
+ "themeThumbs": {
+  "blackmoney": "assets/themes/blackmoney.svg",
+  "paper": "assets/themes/paper.svg",
+  "sora": "assets/themes/sora.svg",
+  "circuit": "assets/themes/circuit.svg",
+  "amber": "assets/themes/amber.svg",
+  "indigo": "assets/themes/indigo.svg",
+  "crimson": "assets/themes/crimson.svg",
+  "slate": "assets/themes/slate.svg"
+ },
+ "work": [
+  {
+   "when": "Summer 2027",
+   "title": "Incoming Software Development Engineer Intern",
+   "org": "Amazon",
+   "where": "Seattle, WA",
+   "desc": "I’ll join Amazon in Seattle for a software development engineering internship in summer 2027."
+  },
+  {
+   "when": "Sep 2026 – Present",
+   "title": "Lead AI Security Engineer",
+   "org": "AgenTrust",
+   "where": "Athens, GA",
+   "desc": "I turn our research on authority bias into safeguards for AI agents. I test how agents respond to urgency and impersonation and score proposed actions across four tools."
+  },
+  {
+   "when": "Oct 2026 – Present",
+   "title": "Student Cybersecurity and Engineering Initiative Lead",
+   "org": "UGA LLM Lab",
+   "where": "Athens, GA",
+   "desc": "The lab director selected me to launch the cybersecurity initiative. I recruited and lead a four-student team building security software and creating research and mentorship opportunities."
+  },
+  {
+   "when": "Jan 2026 – Present",
+   "title": "Undergraduate Lead Researcher, LLM Sycophancy and Authority Bias",
+   "org": "UGA School of Computing",
+   "where": "Athens, GA",
+   "desc": "I led a 40-person research team studying how tone changes model responses. In nine months we took the project from a research question to a CHI 2027 submission."
+  },
+  {
+   "when": "Sep 2026 – Present",
+   "title": "Project Manager and Researcher, World Models at the Edge",
+   "org": "AI@UGA",
+   "where": "Athens, GA",
+   "desc": "I lead World Models at the Edge. We test four hypotheses across 27 hardware and model configurations, measuring latency, energy use, and three other metrics on GPUs, Jetson Orin, and Qualcomm NPUs."
+  },
+  {
+   "when": "Apr – May 2026",
+   "title": "ML Researcher, RLHF Data",
+   "org": "Spoof",
+   "where": "Remote",
+   "desc": "I completed 50 reinforcement learning from human feedback tasks and made about 2,000 preference comparisons. I wrote a rationale for every judgment and applied that rubric design to our research at UGA."
+  }
+ ],
+ "talks": [],
+ "links": [
+  {
+   "label": "GitHub",
+   "url": "https://github.com/sriharshithavaranasi"
+  },
+  {
+   "label": "LinkedIn",
+   "url": "https://www.linkedin.com/in/sri-harshitha-varanasi-274540229/"
+  },
+  {
+   "label": "Email",
+   "url": "mailto:sriharshitha.varanasi@gmail.com"
+  },
+  {
+   "label": "Résumé",
+   "url": "../Sri-Harshitha-Varanasi-Resume.pdf"
+  }
+ ],
+ "more": []
+}

@@ -1,0 +1,115 @@
+{
+ "owner": "sriharshithavaranasi",
+ "source": "Résumé and project descriptions",
+ "languages": [
+  {
+   "name": "Python"
+  },
+  {
+   "name": "Java"
+  },
+  {
+   "name": "C/C++"
+  },
+  {
+   "name": "SQL"
+  },
+  {
+   "name": "JavaScript"
+  },
+  {
+   "name": "R"
+  },
+  {
+   "name": "HTML/CSS"
+  }
+ ],
+ "tools": [
+  {
+   "name": "pandas"
+  },
+  {
+   "name": "NumPy"
+  },
+  {
+   "name": "Matplotlib"
+  },
+  {
+   "name": "Flask"
+  },
+  {
+   "name": "FastAPI"
+  },
+  {
+   "name": "React"
+  },
+  {
+   "name": "Node.js"
+  },
+  {
+   "name": "PostgreSQL"
+  },
+  {
+   "name": "Git"
+  },
+  {
+   "name": "Docker"
+  },
+  {
+   "name": "GitHub Actions"
+  },
+  {
+   "name": "CI/CD"
+  },
+  {
+   "name": "GCP"
+  }
+ ],
+ "ai": [
+  {
+   "name": "LLM evaluation"
+  },
+  {
+   "name": "Agent security"
+  },
+  {
+   "name": "RLHF"
+  },
+  {
+   "name": "Computer vision"
+  },
+  {
+   "name": "World models"
+  },
+  {
+   "name": "Anthropic API"
+  },
+  {
+   "name": "Hugging Face"
+  }
+ ],
+ "hardware": [
+  {
+   "name": "NVIDIA Jetson Orin"
+  },
+  {
+   "name": "Qualcomm NPU"
+  },
+  {
+   "name": "Arduino"
+  },
+  {
+   "name": "ESP32"
+  }
+ ],
+ "site": [
+  {
+   "name": "Vanilla JS",
+   "via": "Neovim interface"
+  },
+  {
+   "name": "Canvas 2D",
+   "via": "code wall and tracking"
+  }
+ ]
+}

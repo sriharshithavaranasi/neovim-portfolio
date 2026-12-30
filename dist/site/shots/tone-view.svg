@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="monospace">
+ <defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.1" fill="#38393d"/></pattern></defs>
+ <rect width="960" height="540" fill="#101114"/><rect width="960" height="540" fill="url(#dots)"/>
+ <path d="M28 70H932 M28 477H932" fill="none" stroke="#424446" stroke-width="1"/>
+ <text x="32" y="46" font-size="30" fill="#c4b0ff" text-anchor="start">Authority bias in LLMs</text><text x="928" y="45" font-size="21" fill="#a7a9ab" text-anchor="end">overview</text>
+ <text x="50" y="135" font-size="31" fill="#eeeae1" text-anchor="start">Required formulas retained</text><text x="52" y="196" font-size="25" fill="#a7a9ab" text-anchor="start">Layperson tone</text><rect x="52" y="216" width="687" height="38" rx="0" fill="#211e2a" stroke="#48454e" stroke-width="2"/><text x="915" y="252" font-size="39" fill="#c4b0ff" text-anchor="end">0 of 6</text><text x="52" y="328" font-size="25" fill="#a7a9ab" text-anchor="start">Authoritative tone</text><rect x="52" y="348" width="687" height="38" rx="0" fill="#211e2a" stroke="#48454e" stroke-width="2"/><rect x="52" y="348" width="604.5600000000001" height="38" rx="0" fill="#c4b0ff" stroke="#c4b0ff" stroke-width="2"/><text x="915" y="384" font-size="39" fill="#c4b0ff" text-anchor="end">88%</text><text x="52" y="445" font-size="24" fill="#a7a9ab" text-anchor="start">540 responses  /  GPT-5.1 + Gemini 3</text>
+ <text x="32" y="518" font-size="22" fill="#c4b0ff" text-anchor="start">AI research</text><text x="928" y="518" font-size="21" fill="#a7a9ab" text-anchor="end">UGA · CHI 2027 submission</text>
+ </svg>

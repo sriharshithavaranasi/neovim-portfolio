@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="monospace">
+ <defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.1" fill="#38393d"/></pattern></defs>
+ <rect width="960" height="540" fill="#101114"/><rect width="960" height="540" fill="url(#dots)"/>
+ <path d="M28 70H932 M28 477H932" fill="none" stroke="#424446" stroke-width="1"/>
+ <text x="32" y="46" font-size="30" fill="#c4b0ff" text-anchor="start">Authority bias in LLMs</text><text x="928" y="45" font-size="21" fill="#a7a9ab" text-anchor="end">field notes</text>
+ <text x="48" y="145" font-size="32" fill="#c4b0ff" text-anchor="start">Does sounding like an expert change the</text><text x="48" y="188" font-size="32" fill="#c4b0ff" text-anchor="start">answer?</text><text x="48" y="259" font-size="23" fill="#eeeae1" text-anchor="start">Tone alone increased answer length by 61.3%. When prompts</text><text x="48" y="293" font-size="23" fill="#eeeae1" text-anchor="start">sounded like they came from a layperson, responses omitted</text><text x="48" y="327" font-size="23" fill="#eeeae1" text-anchor="start">all six required formulas. An authoritative tone retained</text><text x="48" y="361" font-size="23" fill="#eeeae1" text-anchor="start">88%. We submitted the study to CHI 2027.</text>
+ <text x="32" y="518" font-size="22" fill="#c4b0ff" text-anchor="start">AI research</text><text x="928" y="518" font-size="21" fill="#a7a9ab" text-anchor="end">UGA · CHI 2027 submission</text>
+ </svg>
